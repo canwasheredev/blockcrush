@@ -1,0 +1,2 @@
+# blockcrush
+Alternative of BlockBlast
